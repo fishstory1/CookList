@@ -1,0 +1,17 @@
+node_modules/
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
+# 保留 GitHub Actions 工作流（不要忽略）
+!.github/
+!.github/workflows/
+!.github/workflows/*.yml

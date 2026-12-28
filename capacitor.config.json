@@ -1,0 +1,15 @@
+{
+  "appId": "com.lighttodo.app",
+  "appName": "轻量待办",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

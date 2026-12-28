@@ -1,0 +1,10 @@
+{
+  "name": "lighttodo-v5-android",
+  "version": "5.1.0",
+  "description": "轻量待办 v5.1 — Android WebView 离线工程（兼容 Capacitor）",
+  "private": true,
+  "scripts": {
+    "sync:www": "cp www/index.html android/app/src/main/assets/www/index.html && cp www/manifest.json android/app/src/main/assets/www/manifest.json && cp www/sw.js android/app/src/main/assets/www/sw.js",
+    "build:apk": "bash ./build_apk.sh"
+  }
+}
